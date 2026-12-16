@@ -1,6 +1,7 @@
 
-[[Life-History Trade-Offs]]
+[[Life-History Trade-Offs]] 
 
-[[Species]]
-[[Parasites]]
-[[GMO]]
+[[Species]] 
+[[动物行为]] 
+[[Parasites]] 
+[[GMO]] 

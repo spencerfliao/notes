@@ -29,7 +29,6 @@ We grasp large numbers poorly
 ![[Death by Black Hole#^375724]]
 
 
-
 产生原因：人脑为了节省认知资源，倾向于过度简化复杂现实
 
 局部当整体：∃x∈S, P(x) → ∀x∈S, P(x)

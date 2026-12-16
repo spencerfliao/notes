@@ -1,10 +1,10 @@
 ---
 title: 🧑🏼‍🔬 Hi, I'm Spencer!
 ---
-I am deeply interested in interdisciplinary studies that combine **biology, anthropology, and psychology** to explore the complexities of human behavior, technological evolution, and societal development, as discussed by leading thinkers like **Robert Sapolsky** and **Richard Dawkins**. My reading also focuses on how our understanding of neuroscience and the evolution of brains informs the designs of neural networks and influence the advancement of machine learning techniques.
+I am deeply interested in interdisciplinary studies that combine **biology, anthropology, and psychology** to explore the complexities of human behavior, technological evolution, and societal development, as discussed by thinkers like **Robert Sapolsky** and **Richard Dawkins**. My reading also focuses on how our understanding of neuroscience and the evolution of brains informs the designs of neural networks and influence the advancement of machine learning techniques.
 
 I continually update my most recent studies through note-taking and quotes of book, courses, and documentaries. Start by checking out stuff about...
-- [[Physical World]] - the one we live in with all its bizarre properties
+- [[Reality]] - the one we live in with all its bizarre properties
 - [[Biology]] - the study of life, which as Dawkins puts it, is "the Greatest Show on Earth"
 - [[Humans]] - the science of us — from body, to brain, to what we build
 - [[Humanities]] - the collective subjectivity we created

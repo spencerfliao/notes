@@ -4,7 +4,7 @@
 
 The 24-chromosomes myth
 ![[Genome#^91f410]] ^a4e326
-- Confirmation bias: we see what we expect to see
+- We see what we expect to see
 - Authority bias: Painter was respected and so was not questioned
 - Paradigm inertia: once an idea becomes consensus, it becomes invisible
 - The importance of tools: better staining and imaging revealed the truth

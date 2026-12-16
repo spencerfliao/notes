@@ -1,6 +1,6 @@
 
 [[Human Evolution]]
-[[vs Other Species]]
+[[Humans vs Other Species]]
 [[Entangled Causation]]
 
 [[Heritability]]

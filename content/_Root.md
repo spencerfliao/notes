@@ -1,11 +1,12 @@
 
 [[Knowledge]] 
 
-[[Physical World]] 
+[[Reality]] 
 [[Biology]] 
 [[Humans]] 
 [[Humanities]] 
 [[Growth]] 
-
-[[Channel]] 
 [[Random]] 
+
+[[频道]] 
+[[账号]] 

@@ -13,6 +13,8 @@
 - **2002 [[Philosophy]] VSI**
 - **1983 [[Hegel]]**
 
+#### Society
+[[失业]]
 ##### Culture
 - Susan Sontag 1933-2004 (71)
 	- **1964 [[Against Interpretation]]**

@@ -1,4 +1,6 @@
 
-[[Humor]]
-[[Beautifully Written]]
-[[Fascinating]]
+[[Beautifully Written]] 
+
+[[Humor]] 
+
+[[Fascinating]] 

@@ -6,7 +6,7 @@
 **Instead of 'A causes B', you get something like:**
 	**A influences B, which in turn affects A, and both are modulated by C, D, and context X**
 
-**No [[Single-Factor Determinism]]**
+**Not [[Single-Factor Determinism]]**
 
 GxE: difficult dichotomy of nature vs nurture
 - Complex multi-factor interplay = [[Decentralized Systems]] - difficulty in understanding it is an example of [[Conceptual Limitation]]
