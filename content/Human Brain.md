@@ -5,6 +5,8 @@
 
 [[Neuroplasticity]]
 
+[[Neurodivergence]]
+
 [[Perception]]
 [[Pain]]
 [[Intelligence]]
